@@ -1,0 +1,5 @@
+{
+  "name": "VoxelizeIt",
+  "description": "Turn any 3D OBJ model into a voxel art masterpiece. Adjust resolution from abstract blocks to detailed approximations.",
+  "requestFramePermissions": []
+}
